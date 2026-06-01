@@ -1,0 +1,2 @@
+# calculator-web-app
+&lt;!DOCTYPE html> &lt;html> &lt;body>  &lt;input id="num1"> &lt;input id="num2">  &lt;button onclick="add()">Add&lt;/button>  &lt;p id="ans">&lt;/p>  &lt;script> function add(){     let a=Number(document.getElementById("num1").value);     let b=Number(document.getElementById("num2").value);      document.getElementById("ans").innerHTML=a+b; } &lt;/script>  &lt;/body> &lt;/html>
